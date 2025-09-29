@@ -1,20 +1,19 @@
 body {
   font-family: Arial, sans-serif;
-  background-color: #f4f4f4;
+  background-color: #dfdfdf;
+  display: flex;
   margin: 0;
   padding: 0;
-  display: flex;
   justify-content: center;
   align-items: center;
   height: 100vh;
 }
 
 .container {
-  max-width: 400px;
+  max-width: 500px;
   background-color: #fff;
   padding: 20px;
   border-radius: 8px;
-  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
   text-align: center;
 }
 
@@ -24,17 +23,17 @@ body {
   margin-bottom: 20px;
 }
 
-.form-group {
+.form {
   margin-bottom: 20px;
 }
 
-.form-group label {
+.form label {
   display: block;
   font-weight: bold;
 }
 
-.form-group input[type="text"],
-.form-group input[type="password"] {
+.form input[type="text"],
+.form input[type="password"] {
   width: 80%;
   padding: 10px;
   border: 1px solid #ccc;
@@ -42,8 +41,8 @@ body {
   text-align: center;
 }
 
-.form-group button {
-  padding: 10px 20px;
+.form button {
+    padding: 10px 100px;
     background-color: #D31024;
     color: #fff;
     border: none;
@@ -52,8 +51,4 @@ body {
     border-top-left-radius: 20px; 
     border-bottom-left-radius: 20px; 
     cursor: pointer;
-}
-
-.form-group button:hover {
-  background-color: #c11122;
 }
